@@ -1,0 +1,13 @@
+{
+    "device": {
+        "adb_path": "D:\\Program\\adb.exe",
+        "device_serial": "emulator-5554"
+    },
+    "image_recognition": {
+        "threshold": 0.55
+    },
+    "automation": {
+        "bow_interval": 15,
+        "max_failures": 3
+    }
+}
